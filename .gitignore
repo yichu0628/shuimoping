@@ -1,0 +1,39 @@
+# 本机环境与构建产物
+.pio/
+.pio-core/
+.venv/
+venv/
+node_modules/
+.next/
+out/
+dist/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+.cache/
+coverage/
+.DS_Store
+.vscode/
+.idea/
+# 私有配置和运行数据
+.env
+.env.*
+!.env.example
+.jwt_secret
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+*.log
+runtime_uploads/
+# 镜像和备份通过 Releases 另行管理
+*.bin
+*.elf
+*.map
+*.zip
+_archive/
+# 可由安装脚本重新生成
+backend/fonts/bitmap/
+backend/fonts/truetype/

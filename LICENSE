@@ -1,0 +1,9 @@
+本仓库按目录保留不同来源的许可证，不将整个工程统一改成 MIT。
+
+- firmware/：包含 InkTag A0 驱动的派生固件，AGPL-3.0-only；同时保留 InkSight MIT 声明。
+- firmware-s3-a1/、backend/、webapp/：基于 InkSight 及华为适配参考项目；MIT 声明见 LICENSES/。
+- third_party/inktag/：InkTag 参考代码，AGPL-3.0-only。
+- 构建时下载的依赖库、字体与词库各自保留其原许可证。
+
+AGPL-3.0 正文：https://www.gnu.org/licenses/agpl-3.0.html
+来源与本地修改说明见 THIRD_PARTY_NOTICES.md。

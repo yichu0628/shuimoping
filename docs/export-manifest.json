@@ -1,0 +1,1850 @@
+[
+  {
+    "source": "inksight/backend/.env.example",
+    "destination": "backend/.env.example"
+  },
+  {
+    "source": "inksight/backend/.gitignore",
+    "destination": "backend/.gitignore"
+  },
+  {
+    "source": "inksight/backend/api/__init__.py",
+    "destination": "backend/api/__init__.py"
+  },
+  {
+    "source": "inksight/backend/api/index.py",
+    "destination": "backend/api/index.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/__init__.py",
+    "destination": "backend/api/routes/__init__.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/admin_analytics.py",
+    "destination": "backend/api/routes/admin_analytics.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/auth.py",
+    "destination": "backend/api/routes/auth.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/config.py",
+    "destination": "backend/api/routes/config.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/device.py",
+    "destination": "backend/api/routes/device.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/device_ota.py",
+    "destination": "backend/api/routes/device_ota.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/discover.py",
+    "destination": "backend/api/routes/discover.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/firmware.py",
+    "destination": "backend/api/routes/firmware.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/locations.py",
+    "destination": "backend/api/routes/locations.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/mobile.py",
+    "destination": "backend/api/routes/mobile.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/modes.py",
+    "destination": "backend/api/routes/modes.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/pages.py",
+    "destination": "backend/api/routes/pages.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/render.py",
+    "destination": "backend/api/routes/render.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/stats.py",
+    "destination": "backend/api/routes/stats.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/uploads.py",
+    "destination": "backend/api/routes/uploads.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/user.py",
+    "destination": "backend/api/routes/user.py"
+  },
+  {
+    "source": "inksight/backend/api/routes/voice.py",
+    "destination": "backend/api/routes/voice.py"
+  },
+  {
+    "source": "inksight/backend/api/shared.py",
+    "destination": "backend/api/shared.py"
+  },
+  {
+    "source": "inksight/backend/core/__init__.py",
+    "destination": "backend/core/__init__.py"
+  },
+  {
+    "source": "inksight/backend/core/activity_store.py",
+    "destination": "backend/core/activity_store.py"
+  },
+  {
+    "source": "inksight/backend/core/auth.py",
+    "destination": "backend/core/auth.py"
+  },
+  {
+    "source": "inksight/backend/core/cache.py",
+    "destination": "backend/core/cache.py"
+  },
+  {
+    "source": "inksight/backend/core/config.py",
+    "destination": "backend/core/config.py"
+  },
+  {
+    "source": "inksight/backend/core/config_store.py",
+    "destination": "backend/core/config_store.py"
+  },
+  {
+    "source": "inksight/backend/core/content.py",
+    "destination": "backend/core/content.py"
+  },
+  {
+    "source": "inksight/backend/core/context.py",
+    "destination": "backend/core/context.py"
+  },
+  {
+    "source": "inksight/backend/core/crypto.py",
+    "destination": "backend/core/crypto.py"
+  },
+  {
+    "source": "inksight/backend/core/db.py",
+    "destination": "backend/core/db.py"
+  },
+  {
+    "source": "inksight/backend/core/email.py",
+    "destination": "backend/core/email.py"
+  },
+  {
+    "source": "inksight/backend/core/errors.py",
+    "destination": "backend/core/errors.py"
+  },
+  {
+    "source": "inksight/backend/core/i18n.py",
+    "destination": "backend/core/i18n.py"
+  },
+  {
+    "source": "inksight/backend/core/image_processing.py",
+    "destination": "backend/core/image_processing.py"
+  },
+  {
+    "source": "inksight/backend/core/json_content.py",
+    "destination": "backend/core/json_content.py"
+  },
+  {
+    "source": "inksight/backend/core/json_renderer.py",
+    "destination": "backend/core/json_renderer.py"
+  },
+  {
+    "source": "inksight/backend/core/layout_presets.py",
+    "destination": "backend/core/layout_presets.py"
+  },
+  {
+    "source": "inksight/backend/core/mode_catalog.py",
+    "destination": "backend/core/mode_catalog.py"
+  },
+  {
+    "source": "inksight/backend/core/mode_generator.py",
+    "destination": "backend/core/mode_generator.py"
+  },
+  {
+    "source": "inksight/backend/core/mode_registry.py",
+    "destination": "backend/core/mode_registry.py"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/ai_chat.json",
+    "destination": "backend/core/modes/builtin/ai_chat.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/almanac.json",
+    "destination": "backend/core/modes/builtin/almanac.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/artwall.json",
+    "destination": "backend/core/modes/builtin/artwall.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/bias.json",
+    "destination": "backend/core/modes/builtin/bias.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/briefing.json",
+    "destination": "backend/core/modes/builtin/briefing.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/calendar.json",
+    "destination": "backend/core/modes/builtin/calendar.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/challenge.json",
+    "destination": "backend/core/modes/builtin/challenge.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/countdown.json",
+    "destination": "backend/core/modes/builtin/countdown.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/daily.json",
+    "destination": "backend/core/modes/builtin/daily.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/almanac.json",
+    "destination": "backend/core/modes/builtin/en/almanac.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/artwall.json",
+    "destination": "backend/core/modes/builtin/en/artwall.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/bias.json",
+    "destination": "backend/core/modes/builtin/en/bias.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/briefing.json",
+    "destination": "backend/core/modes/builtin/en/briefing.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/calendar.json",
+    "destination": "backend/core/modes/builtin/en/calendar.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/challenge.json",
+    "destination": "backend/core/modes/builtin/en/challenge.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/countdown.json",
+    "destination": "backend/core/modes/builtin/en/countdown.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/daily.json",
+    "destination": "backend/core/modes/builtin/en/daily.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/fitness.json",
+    "destination": "backend/core/modes/builtin/en/fitness.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/habit.json",
+    "destination": "backend/core/modes/builtin/en/habit.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/letter.json",
+    "destination": "backend/core/modes/builtin/en/letter.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/lifebar.json",
+    "destination": "backend/core/modes/builtin/en/lifebar.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/memo.json",
+    "destination": "backend/core/modes/builtin/en/memo.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/moyu.json",
+    "destination": "backend/core/modes/builtin/en/moyu.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/my_adaptive.json",
+    "destination": "backend/core/modes/builtin/en/my_adaptive.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/my_quote.json",
+    "destination": "backend/core/modes/builtin/en/my_quote.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/poetry.json",
+    "destination": "backend/core/modes/builtin/en/poetry.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/question.json",
+    "destination": "backend/core/modes/builtin/en/question.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/recipe.json",
+    "destination": "backend/core/modes/builtin/en/recipe.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/riddle.json",
+    "destination": "backend/core/modes/builtin/en/riddle.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/roast.json",
+    "destination": "backend/core/modes/builtin/en/roast.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/stoic.json",
+    "destination": "backend/core/modes/builtin/en/stoic.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/story.json",
+    "destination": "backend/core/modes/builtin/en/story.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/thisday.json",
+    "destination": "backend/core/modes/builtin/en/thisday.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/timetable.json",
+    "destination": "backend/core/modes/builtin/en/timetable.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/weather.json",
+    "destination": "backend/core/modes/builtin/en/weather.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/word_of_the_day.json",
+    "destination": "backend/core/modes/builtin/en/word_of_the_day.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/en/zen.json",
+    "destination": "backend/core/modes/builtin/en/zen.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/fitness.json",
+    "destination": "backend/core/modes/builtin/fitness.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/habit.json",
+    "destination": "backend/core/modes/builtin/habit.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/letter.json",
+    "destination": "backend/core/modes/builtin/letter.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/lifebar.json",
+    "destination": "backend/core/modes/builtin/lifebar.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/memo.json",
+    "destination": "backend/core/modes/builtin/memo.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/moyu.json",
+    "destination": "backend/core/modes/builtin/moyu.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/my_adaptive.json",
+    "destination": "backend/core/modes/builtin/my_adaptive.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/my_quote.json",
+    "destination": "backend/core/modes/builtin/my_quote.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/poetry.json",
+    "destination": "backend/core/modes/builtin/poetry.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/question.json",
+    "destination": "backend/core/modes/builtin/question.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/recipe.json",
+    "destination": "backend/core/modes/builtin/recipe.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/riddle.json",
+    "destination": "backend/core/modes/builtin/riddle.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/roast.json",
+    "destination": "backend/core/modes/builtin/roast.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/stoic.json",
+    "destination": "backend/core/modes/builtin/stoic.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/story.json",
+    "destination": "backend/core/modes/builtin/story.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/thisday.json",
+    "destination": "backend/core/modes/builtin/thisday.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/timetable.json",
+    "destination": "backend/core/modes/builtin/timetable.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/vocab_review.json",
+    "destination": "backend/core/modes/builtin/vocab_review.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/weather.json",
+    "destination": "backend/core/modes/builtin/weather.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/word_of_the_day.json",
+    "destination": "backend/core/modes/builtin/word_of_the_day.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/builtin/zen.json",
+    "destination": "backend/core/modes/builtin/zen.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/custom/.gitkeep",
+    "destination": "backend/core/modes/custom/.gitkeep"
+  },
+  {
+    "source": "inksight/backend/core/modes/custom/mobile_note.json",
+    "destination": "backend/core/modes/custom/mobile_note.json"
+  },
+  {
+    "source": "inksight/backend/core/modes/schema/mode_schema.json",
+    "destination": "backend/core/modes/schema/mode_schema.json"
+  },
+  {
+    "source": "inksight/backend/core/native/README.md",
+    "destination": "backend/core/native/README.md"
+  },
+  {
+    "source": "inksight/backend/core/native/eink_dither.cpp",
+    "destination": "backend/core/native/eink_dither.cpp"
+  },
+  {
+    "source": "inksight/backend/core/native_dither.py",
+    "destination": "backend/core/native_dither.py"
+  },
+  {
+    "source": "inksight/backend/core/patterns/__init__.py",
+    "destination": "backend/core/patterns/__init__.py"
+  },
+  {
+    "source": "inksight/backend/core/patterns/error.py",
+    "destination": "backend/core/patterns/error.py"
+  },
+  {
+    "source": "inksight/backend/core/patterns/utils.py",
+    "destination": "backend/core/patterns/utils.py"
+  },
+  {
+    "source": "inksight/backend/core/pipeline.py",
+    "destination": "backend/core/pipeline.py"
+  },
+  {
+    "source": "inksight/backend/core/renderer.py",
+    "destination": "backend/core/renderer.py"
+  },
+  {
+    "source": "inksight/backend/core/scheduler.py",
+    "destination": "backend/core/scheduler.py"
+  },
+  {
+    "source": "inksight/backend/core/schemas.py",
+    "destination": "backend/core/schemas.py"
+  },
+  {
+    "source": "inksight/backend/core/static_content.py",
+    "destination": "backend/core/static_content.py"
+  },
+  {
+    "source": "inksight/backend/core/static_store.py",
+    "destination": "backend/core/static_store.py"
+  },
+  {
+    "source": "inksight/backend/core/stats_store.py",
+    "destination": "backend/core/stats_store.py"
+  },
+  {
+    "source": "inksight/backend/core/vocab_data/core_en.json",
+    "destination": "backend/core/vocab_data/core_en.json"
+  },
+  {
+    "source": "inksight/backend/core/vocab_store.py",
+    "destination": "backend/core/vocab_store.py"
+  },
+  {
+    "source": "inksight/backend/core/voice_service.py",
+    "destination": "backend/core/voice_service.py"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/Soup.png",
+    "destination": "backend/fonts/icons/Soup.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/app.png",
+    "destination": "backend/fonts/icons/app.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/art.png",
+    "destination": "backend/fonts/icons/art.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/body.png",
+    "destination": "backend/fonts/icons/body.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/book.png",
+    "destination": "backend/fonts/icons/book.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/breakfast.png",
+    "destination": "backend/fonts/icons/breakfast.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/calendar.png",
+    "destination": "backend/fonts/icons/calendar.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/cloud.png",
+    "destination": "backend/fonts/icons/cloud.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/cookie.png",
+    "destination": "backend/fonts/icons/cookie.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/dinner.png",
+    "destination": "backend/fonts/icons/dinner.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/electric_bolt.png",
+    "destination": "backend/fonts/icons/electric_bolt.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/exercise.png",
+    "destination": "backend/fonts/icons/exercise.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/flag.png",
+    "destination": "backend/fonts/icons/flag.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/foggy.png",
+    "destination": "backend/fonts/icons/foggy.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/food.png",
+    "destination": "backend/fonts/icons/food.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/global.png",
+    "destination": "backend/fonts/icons/global.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/habit.png",
+    "destination": "backend/fonts/icons/habit.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/lunch.png",
+    "destination": "backend/fonts/icons/lunch.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/meat.png",
+    "destination": "backend/fonts/icons/meat.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/memo.png",
+    "destination": "backend/fonts/icons/memo.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/memo_img.png",
+    "destination": "backend/fonts/icons/memo_img.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/mic.png",
+    "destination": "backend/fonts/icons/mic.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/mobile.png",
+    "destination": "backend/fonts/icons/mobile.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/my_adaptive.png",
+    "destination": "backend/fonts/icons/my_adaptive.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/my_quote.png",
+    "destination": "backend/fonts/icons/my_quote.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/partly_cloudy.png",
+    "destination": "backend/fonts/icons/partly_cloudy.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/power.png",
+    "destination": "backend/fonts/icons/power.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/question.png",
+    "destination": "backend/fonts/icons/question.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/rainy.png",
+    "destination": "backend/fonts/icons/rainy.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/rice.png",
+    "destination": "backend/fonts/icons/rice.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/robot.png",
+    "destination": "backend/fonts/icons/robot.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/robot2.png",
+    "destination": "backend/fonts/icons/robot2.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/rst.png",
+    "destination": "backend/fonts/icons/rst.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/school.png",
+    "destination": "backend/fonts/icons/school.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/snow.png",
+    "destination": "backend/fonts/icons/snow.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/star.png",
+    "destination": "backend/fonts/icons/star.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/sunny.png",
+    "destination": "backend/fonts/icons/sunny.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/swap.png",
+    "destination": "backend/fonts/icons/swap.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/thisday.png",
+    "destination": "backend/fonts/icons/thisday.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/thunderstorm.png",
+    "destination": "backend/fonts/icons/thunderstorm.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/tips.png",
+    "destination": "backend/fonts/icons/tips.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/vegetable.png",
+    "destination": "backend/fonts/icons/vegetable.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/vital.png",
+    "destination": "backend/fonts/icons/vital.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/word.png",
+    "destination": "backend/fonts/icons/word.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/yes.png",
+    "destination": "backend/fonts/icons/yes.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/zen.png",
+    "destination": "backend/fonts/icons/zen.png"
+  },
+  {
+    "source": "inksight/backend/fonts/icons/zen_img.png",
+    "destination": "backend/fonts/icons/zen_img.png"
+  },
+  {
+    "source": "inksight/backend/migrations/__init__.py",
+    "destination": "backend/migrations/__init__.py"
+  },
+  {
+    "source": "inksight/backend/pytest.ini",
+    "destination": "backend/pytest.ini"
+  },
+  {
+    "source": "inksight/backend/requirements.txt",
+    "destination": "backend/requirements.txt"
+  },
+  {
+    "source": "inksight/backend/scripts/build_native_dither.py",
+    "destination": "backend/scripts/build_native_dither.py"
+  },
+  {
+    "source": "inksight/backend/scripts/import_kylebing_vocab.py",
+    "destination": "backend/scripts/import_kylebing_vocab.py"
+  },
+  {
+    "source": "inksight/backend/scripts/setup_fonts.py",
+    "destination": "backend/scripts/setup_fonts.py"
+  },
+  {
+    "source": "inksight/backend/scripts/test_focus_alert.py",
+    "destination": "backend/scripts/test_focus_alert.py"
+  },
+  {
+    "source": "inksight/backend/static/art/chanyilianhua.png",
+    "destination": "backend/static/art/chanyilianhua.png"
+  },
+  {
+    "source": "inksight/backend/static/art/moyun.png",
+    "destination": "backend/static/art/moyun.png"
+  },
+  {
+    "source": "inksight/backend/static/art/shanjuqiuming.png",
+    "destination": "backend/static/art/shanjuqiuming.png"
+  },
+  {
+    "source": "inksight/backend/static/art/yunjuanyunshu.png",
+    "destination": "backend/static/art/yunjuanyunshu.png"
+  },
+  {
+    "source": "inksight/backend/static/art/zhulinqixian.png",
+    "destination": "backend/static/art/zhulinqixian.png"
+  },
+  {
+    "source": "inksight/backend/static/console/console.css",
+    "destination": "backend/static/console/console.css"
+  },
+  {
+    "source": "inksight/backend/static/console/console.js",
+    "destination": "backend/static/console/console.js"
+  },
+  {
+    "source": "inksight/backend/static/console/index.html",
+    "destination": "backend/static/console/index.html"
+  },
+  {
+    "source": "inksight/backend/tests/__init__.py",
+    "destination": "backend/tests/__init__.py"
+  },
+  {
+    "source": "inksight/backend/tests/conftest.py",
+    "destination": "backend/tests/conftest.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_auth.py",
+    "destination": "backend/tests/test_auth.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_billing_quota.py",
+    "destination": "backend/tests/test_billing_quota.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_crypto.py",
+    "destination": "backend/tests/test_crypto.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_custom_mode_api_key.py",
+    "destination": "backend/tests/test_custom_mode_api_key.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_custom_mode_api_key_simple.py",
+    "destination": "backend/tests/test_custom_mode_api_key_simple.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_discover.py",
+    "destination": "backend/tests/test_discover.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_firmware_api.py",
+    "destination": "backend/tests/test_firmware_api.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_habit.py",
+    "destination": "backend/tests/test_habit.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_image_processing.py",
+    "destination": "backend/tests/test_image_processing.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_integration.py",
+    "destination": "backend/tests/test_integration.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_json_content.py",
+    "destination": "backend/tests/test_json_content.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_json_renderer.py",
+    "destination": "backend/tests/test_json_renderer.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_locations_api.py",
+    "destination": "backend/tests/test_locations_api.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_mode_registry.py",
+    "destination": "backend/tests/test_mode_registry.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_ota_chip_family.py",
+    "destination": "backend/tests/test_ota_chip_family.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_stats_store.py",
+    "destination": "backend/tests/test_stats_store.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_cache.py",
+    "destination": "backend/tests/test_unit_cache.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_config_store.py",
+    "destination": "backend/tests/test_unit_config_store.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_content.py",
+    "destination": "backend/tests/test_unit_content.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_context.py",
+    "destination": "backend/tests/test_unit_context.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_db.py",
+    "destination": "backend/tests/test_unit_db.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_pipeline.py",
+    "destination": "backend/tests/test_unit_pipeline.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_renderer.py",
+    "destination": "backend/tests/test_unit_renderer.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_schemas.py",
+    "destination": "backend/tests/test_unit_schemas.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_unit_static.py",
+    "destination": "backend/tests/test_unit_static.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_user_llm_config_delete.py",
+    "destination": "backend/tests/test_user_llm_config_delete.py"
+  },
+  {
+    "source": "inksight/backend/tests/test_vocab_review.py",
+    "destination": "backend/tests/test_vocab_review.py"
+  },
+  {
+    "source": "inksight/docs/api-key.md",
+    "destination": "docs/api-key.md"
+  },
+  {
+    "source": "inksight/docs/api.md",
+    "destination": "docs/api.md"
+  },
+  {
+    "source": "inksight/docs/architecture.md",
+    "destination": "docs/architecture.md"
+  },
+  {
+    "source": "inksight/docs/assembly.md",
+    "destination": "docs/assembly.md"
+  },
+  {
+    "source": "inksight/docs/bom.md",
+    "destination": "docs/bom.md"
+  },
+  {
+    "source": "inksight/docs/button-controls.md",
+    "destination": "docs/button-controls.md"
+  },
+  {
+    "source": "inksight/docs/config.md",
+    "destination": "docs/config.md"
+  },
+  {
+    "source": "inksight/docs/custom-mode-dev.md",
+    "destination": "docs/custom-mode-dev.md"
+  },
+  {
+    "source": "inksight/docs/deploy.md",
+    "destination": "docs/deploy.md"
+  },
+  {
+    "source": "inksight/docs/en/api-key.md",
+    "destination": "docs/en/api-key.md"
+  },
+  {
+    "source": "inksight/docs/en/api.md",
+    "destination": "docs/en/api.md"
+  },
+  {
+    "source": "inksight/docs/en/architecture.md",
+    "destination": "docs/en/architecture.md"
+  },
+  {
+    "source": "inksight/docs/en/assembly.md",
+    "destination": "docs/en/assembly.md"
+  },
+  {
+    "source": "inksight/docs/en/bom.md",
+    "destination": "docs/en/bom.md"
+  },
+  {
+    "source": "inksight/docs/en/button-controls.md",
+    "destination": "docs/en/button-controls.md"
+  },
+  {
+    "source": "inksight/docs/en/config.md",
+    "destination": "docs/en/config.md"
+  },
+  {
+    "source": "inksight/docs/en/custom-mode-dev.md",
+    "destination": "docs/en/custom-mode-dev.md"
+  },
+  {
+    "source": "inksight/docs/en/deploy.md",
+    "destination": "docs/en/deploy.md"
+  },
+  {
+    "source": "inksight/docs/en/faq.md",
+    "destination": "docs/en/faq.md"
+  },
+  {
+    "source": "inksight/docs/en/flash.md",
+    "destination": "docs/en/flash.md"
+  },
+  {
+    "source": "inksight/docs/en/hardware.md",
+    "destination": "docs/en/hardware.md"
+  },
+  {
+    "source": "inksight/docs/en/mobile-app.md",
+    "destination": "docs/en/mobile-app.md"
+  },
+  {
+    "source": "inksight/docs/en/vocab-review.md",
+    "destination": "docs/en/vocab-review.md"
+  },
+  {
+    "source": "inksight/docs/en/voice-mode.md",
+    "destination": "docs/en/voice-mode.md"
+  },
+  {
+    "source": "inksight/docs/en/website.md",
+    "destination": "docs/en/website.md"
+  },
+  {
+    "source": "inksight/docs/en/widget.md",
+    "destination": "docs/en/widget.md"
+  },
+  {
+    "source": "inksight/docs/faq.md",
+    "destination": "docs/faq.md"
+  },
+  {
+    "source": "inksight/docs/flash.md",
+    "destination": "docs/flash.md"
+  },
+  {
+    "source": "inksight/docs/hardware.md",
+    "destination": "docs/hardware.md"
+  },
+  {
+    "source": "inksight/docs/mobile-app.md",
+    "destination": "docs/mobile-app.md"
+  },
+  {
+    "source": "inksight/docs/vocab-review.md",
+    "destination": "docs/vocab-review.md"
+  },
+  {
+    "source": "inksight/docs/voice-mode.md",
+    "destination": "docs/voice-mode.md"
+  },
+  {
+    "source": "inksight/docs/website.md",
+    "destination": "docs/website.md"
+  },
+  {
+    "source": "inksight/docs/widget.md",
+    "destination": "docs/widget.md"
+  },
+  {
+    "source": "inksight/images/QQ.jpg",
+    "destination": "images/QQ.jpg"
+  },
+  {
+    "source": "inksight/images/QQ_EN.jpg",
+    "destination": "images/QQ_EN.jpg"
+  },
+  {
+    "source": "inksight/images/build-device.png",
+    "destination": "images/build-device.png"
+  },
+  {
+    "source": "inksight/images/community/case1.png",
+    "destination": "images/community/case1.png"
+  },
+  {
+    "source": "inksight/images/community/case2.png",
+    "destination": "images/community/case2.png"
+  },
+  {
+    "source": "inksight/images/community/case3.png",
+    "destination": "images/community/case3.png"
+  },
+  {
+    "source": "inksight/images/community/case4.png",
+    "destination": "images/community/case4.png"
+  },
+  {
+    "source": "inksight/images/community/pcb1.png",
+    "destination": "images/community/pcb1.png"
+  },
+  {
+    "source": "inksight/images/community/pcb2.png",
+    "destination": "images/community/pcb2.png"
+  },
+  {
+    "source": "inksight/images/configuration.png",
+    "destination": "images/configuration.png"
+  },
+  {
+    "source": "inksight/images/dashboard.png",
+    "destination": "images/dashboard.png"
+  },
+  {
+    "source": "inksight/images/intro.jpg",
+    "destination": "images/intro.jpg"
+  },
+  {
+    "source": "inksight/images/intro_eng.jpg",
+    "destination": "images/intro_eng.jpg"
+  },
+  {
+    "source": "inksight/images/logo.html",
+    "destination": "images/logo.html"
+  },
+  {
+    "source": "inksight/images/mode.png",
+    "destination": "images/mode.png"
+  },
+  {
+    "source": "inksight/images/modes.jpg",
+    "destination": "images/modes.jpg"
+  },
+  {
+    "source": "inksight/images/official_web_screenshot.png",
+    "destination": "images/official_web_screenshot.png"
+  },
+  {
+    "source": "inksight/images/official_web_screenshot_eng.png",
+    "destination": "images/official_web_screenshot_eng.png"
+  },
+  {
+    "source": "inksight/webapp/.env.example",
+    "destination": "webapp/.env.example"
+  },
+  {
+    "source": "inksight/webapp/.gitignore",
+    "destination": "webapp/.gitignore"
+  },
+  {
+    "source": "inksight/webapp/README.md",
+    "destination": "webapp/README.md"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/claim/page.tsx",
+    "destination": "webapp/app/[locale]/claim/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/config/error.tsx",
+    "destination": "webapp/app/[locale]/config/error.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/config/page.tsx",
+    "destination": "webapp/app/[locale]/config/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/discover/page.tsx",
+    "destination": "webapp/app/[locale]/discover/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/docs/[slug]/page.tsx",
+    "destination": "webapp/app/[locale]/docs/[slug]/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/docs/layout.tsx",
+    "destination": "webapp/app/[locale]/docs/layout.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/docs/page.tsx",
+    "destination": "webapp/app/[locale]/docs/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/flash/page.tsx",
+    "destination": "webapp/app/[locale]/flash/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/login/page.tsx",
+    "destination": "webapp/app/[locale]/login/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/mobile/page.tsx",
+    "destination": "webapp/app/[locale]/mobile/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/page.tsx",
+    "destination": "webapp/app/[locale]/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/preview/page.tsx",
+    "destination": "webapp/app/[locale]/preview/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/profile/page.tsx",
+    "destination": "webapp/app/[locale]/profile/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/[locale]/widget/page.tsx",
+    "destination": "webapp/app/[locale]/widget/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/api/_proxy.ts",
+    "destination": "webapp/app/api/_proxy.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/analytics/pageview/route.ts",
+    "destination": "webapp/app/api/analytics/pageview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/config/[mac]/focus-listening/route.ts",
+    "destination": "webapp/app/api/config/[mac]/focus-listening/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/config/[mac]/route.ts",
+    "destination": "webapp/app/api/config/[mac]/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/config/route.ts",
+    "destination": "webapp/app/api/config/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/apply-preview/route.ts",
+    "destination": "webapp/app/api/device/[mac]/apply-preview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/favorite/route.ts",
+    "destination": "webapp/app/api/device/[mac]/favorite/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/favorites/route.ts",
+    "destination": "webapp/app/api/device/[mac]/favorites/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/history/route.ts",
+    "destination": "webapp/app/api/device/[mac]/history/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/refresh/route.ts",
+    "destination": "webapp/app/api/device/[mac]/refresh/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/state/route.ts",
+    "destination": "webapp/app/api/device/[mac]/state/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/device/[mac]/switch/route.ts",
+    "destination": "webapp/app/api/device/[mac]/switch/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/discover/modes/[id]/install/route.ts",
+    "destination": "webapp/app/api/discover/modes/[id]/install/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/discover/modes/publish/route.ts",
+    "destination": "webapp/app/api/discover/modes/publish/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/discover/modes/route.ts",
+    "destination": "webapp/app/api/discover/modes/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/firmware/_shared.ts",
+    "destination": "webapp/app/api/firmware/_shared.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/firmware/download/route.ts",
+    "destination": "webapp/app/api/firmware/download/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/firmware/releases/latest/route.ts",
+    "destination": "webapp/app/api/firmware/releases/latest/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/firmware/releases/route.ts",
+    "destination": "webapp/app/api/firmware/releases/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/firmware/validate-url/route.ts",
+    "destination": "webapp/app/api/firmware/validate-url/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/locations/search/route.ts",
+    "destination": "webapp/app/api/locations/search/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/catalog/route.ts",
+    "destination": "webapp/app/api/modes/catalog/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/custom/[modeId]/route.ts",
+    "destination": "webapp/app/api/modes/custom/[modeId]/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/custom/preview/route.ts",
+    "destination": "webapp/app/api/modes/custom/preview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/custom/route.ts",
+    "destination": "webapp/app/api/modes/custom/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/generate/route.ts",
+    "destination": "webapp/app/api/modes/generate/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/preview/route.ts",
+    "destination": "webapp/app/api/modes/preview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/modes/route.ts",
+    "destination": "webapp/app/api/modes/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/preview/route.ts",
+    "destination": "webapp/app/api/preview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/preview/stream/route.ts",
+    "destination": "webapp/app/api/preview/stream/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/stats/[mac]/route.ts",
+    "destination": "webapp/app/api/stats/[mac]/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/stats/overview/route.ts",
+    "destination": "webapp/app/api/stats/overview/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/uploads/[id]/route.ts",
+    "destination": "webapp/app/api/uploads/[id]/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/uploads/route.test.ts",
+    "destination": "webapp/app/api/uploads/route.test.ts"
+  },
+  {
+    "source": "inksight/webapp/app/api/uploads/route.ts",
+    "destination": "webapp/app/api/uploads/route.ts"
+  },
+  {
+    "source": "inksight/webapp/app/claim/page.tsx",
+    "destination": "webapp/app/claim/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/config/error.tsx",
+    "destination": "webapp/app/config/error.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/config/page.test.ts",
+    "destination": "webapp/app/config/page.test.ts"
+  },
+  {
+    "source": "inksight/webapp/app/config/page.tsx",
+    "destination": "webapp/app/config/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/docs/[slug]/page.tsx",
+    "destination": "webapp/app/docs/[slug]/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/docs/layout.tsx",
+    "destination": "webapp/app/docs/layout.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/docs/mobile-nav.tsx",
+    "destination": "webapp/app/docs/mobile-nav.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/docs/page.tsx",
+    "destination": "webapp/app/docs/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/error.tsx",
+    "destination": "webapp/app/error.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/favicon.ico",
+    "destination": "webapp/app/favicon.ico"
+  },
+  {
+    "source": "inksight/webapp/app/flash/page.tsx",
+    "destination": "webapp/app/flash/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/flash/release-options.test.ts",
+    "destination": "webapp/app/flash/release-options.test.ts"
+  },
+  {
+    "source": "inksight/webapp/app/flash/release-options.ts",
+    "destination": "webapp/app/flash/release-options.ts"
+  },
+  {
+    "source": "inksight/webapp/app/globals.css",
+    "destination": "webapp/app/globals.css"
+  },
+  {
+    "source": "inksight/webapp/app/layout.tsx",
+    "destination": "webapp/app/layout.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/login/page.tsx",
+    "destination": "webapp/app/login/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/mobile/page.tsx",
+    "destination": "webapp/app/mobile/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/page.tsx",
+    "destination": "webapp/app/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/preview/page.tsx",
+    "destination": "webapp/app/preview/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/app/widget/page.tsx",
+    "destination": "webapp/app/widget/page.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/calendar-reminders.tsx",
+    "destination": "webapp/components/config/calendar-reminders.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/device-info.tsx",
+    "destination": "webapp/components/config/device-info.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/eink-preview-panel.tsx",
+    "destination": "webapp/components/config/eink-preview-panel.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/location-picker.tsx",
+    "destination": "webapp/components/config/location-picker.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/mode-composer.tsx",
+    "destination": "webapp/components/config/mode-composer.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/mode-selector.tsx",
+    "destination": "webapp/components/config/mode-selector.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/refresh-strategy-editor.tsx",
+    "destination": "webapp/components/config/refresh-strategy-editor.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/shared.tsx",
+    "destination": "webapp/components/config/shared.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/config/timetable-editor.tsx",
+    "destination": "webapp/components/config/timetable-editor.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/footer.tsx",
+    "destination": "webapp/components/footer.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/mobile/mobile-app-showcase.tsx",
+    "destination": "webapp/components/mobile/mobile-app-showcase.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/navbar.tsx",
+    "destination": "webapp/components/navbar.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/pageview-tracker.tsx",
+    "destination": "webapp/components/pageview-tracker.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/button.tsx",
+    "destination": "webapp/components/ui/button.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/card.tsx",
+    "destination": "webapp/components/ui/card.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/color-select.tsx",
+    "destination": "webapp/components/ui/color-select.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/dialog.tsx",
+    "destination": "webapp/components/ui/dialog.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/screen-size-select.tsx",
+    "destination": "webapp/components/ui/screen-size-select.tsx"
+  },
+  {
+    "source": "inksight/webapp/components/ui/use-hover-dropdown.ts",
+    "destination": "webapp/components/ui/use-hover-dropdown.ts"
+  },
+  {
+    "source": "inksight/webapp/components/user-dropdown.tsx",
+    "destination": "webapp/components/user-dropdown.tsx"
+  },
+  {
+    "source": "inksight/webapp/eslint.config.mjs",
+    "destination": "webapp/eslint.config.mjs"
+  },
+  {
+    "source": "inksight/webapp/lib/auth.ts",
+    "destination": "webapp/lib/auth.ts"
+  },
+  {
+    "source": "inksight/webapp/lib/device-utils.ts",
+    "destination": "webapp/lib/device-utils.ts"
+  },
+  {
+    "source": "inksight/webapp/lib/i18n.ts",
+    "destination": "webapp/lib/i18n.ts"
+  },
+  {
+    "source": "inksight/webapp/lib/locale-server.ts",
+    "destination": "webapp/lib/locale-server.ts"
+  },
+  {
+    "source": "inksight/webapp/lib/locations.ts",
+    "destination": "webapp/lib/locations.ts"
+  },
+  {
+    "source": "inksight/webapp/messages/en.json",
+    "destination": "webapp/messages/en.json"
+  },
+  {
+    "source": "inksight/webapp/messages/zh.json",
+    "destination": "webapp/messages/zh.json"
+  },
+  {
+    "source": "inksight/webapp/next.config.ts",
+    "destination": "webapp/next.config.ts"
+  },
+  {
+    "source": "inksight/webapp/package-lock.json",
+    "destination": "webapp/package-lock.json"
+  },
+  {
+    "source": "inksight/webapp/package.json",
+    "destination": "webapp/package.json"
+  },
+  {
+    "source": "inksight/webapp/postcss.config.mjs",
+    "destination": "webapp/postcss.config.mjs"
+  },
+  {
+    "source": "inksight/webapp/proxy.test.ts",
+    "destination": "webapp/proxy.test.ts"
+  },
+  {
+    "source": "inksight/webapp/proxy.ts",
+    "destination": "webapp/proxy.ts"
+  },
+  {
+    "source": "inksight/webapp/public/file.svg",
+    "destination": "webapp/public/file.svg"
+  },
+  {
+    "source": "inksight/webapp/public/globe.svg",
+    "destination": "webapp/public/globe.svg"
+  },
+  {
+    "source": "inksight/webapp/public/images/.gitkeep",
+    "destination": "webapp/public/images/.gitkeep"
+  },
+  {
+    "source": "inksight/webapp/public/images/QQ.jpg",
+    "destination": "webapp/public/images/QQ.jpg"
+  },
+  {
+    "source": "inksight/webapp/public/images/QQ_EN.jpg",
+    "destination": "webapp/public/images/QQ_EN.jpg"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/config-en.png",
+    "destination": "webapp/public/images/docs/config-en.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/config-zh.png",
+    "destination": "webapp/public/images/docs/config-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/discover-en.png",
+    "destination": "webapp/public/images/docs/discover-en.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/discover-zh.png",
+    "destination": "webapp/public/images/docs/discover-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/flash-en.png",
+    "destination": "webapp/public/images/docs/flash-en.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/flash-zh.png",
+    "destination": "webapp/public/images/docs/flash-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/home-en.png",
+    "destination": "webapp/public/images/docs/home-en.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/home-zh.png",
+    "destination": "webapp/public/images/docs/home-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/preview-en.png",
+    "destination": "webapp/public/images/docs/preview-en.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/preview-zh.png",
+    "destination": "webapp/public/images/docs/preview-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/profile-en-byok.png",
+    "destination": "webapp/public/images/docs/profile-en-byok.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/profile-en-full.png",
+    "destination": "webapp/public/images/docs/profile-en-full.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/profile-zh-byok.png",
+    "destination": "webapp/public/images/docs/profile-zh-byok.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/profile-zh-full.png",
+    "destination": "webapp/public/images/docs/profile-zh-full.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/docs/setting-zh.png",
+    "destination": "webapp/public/images/docs/setting-zh.png"
+  },
+  {
+    "source": "inksight/webapp/public/images/intro.jpg",
+    "destination": "webapp/public/images/intro.jpg"
+  },
+  {
+    "source": "inksight/webapp/public/images/intro_eng.jpg",
+    "destination": "webapp/public/images/intro_eng.jpg"
+  },
+  {
+    "source": "inksight/webapp/public/images/logo.png",
+    "destination": "webapp/public/images/logo.png"
+  },
+  {
+    "source": "inksight/webapp/public/manifest.json",
+    "destination": "webapp/public/manifest.json"
+  },
+  {
+    "source": "inksight/webapp/public/next.svg",
+    "destination": "webapp/public/next.svg"
+  },
+  {
+    "source": "inksight/webapp/public/vercel.svg",
+    "destination": "webapp/public/vercel.svg"
+  },
+  {
+    "source": "inksight/webapp/public/window.svg",
+    "destination": "webapp/public/window.svg"
+  },
+  {
+    "source": "inksight/webapp/tsconfig.json",
+    "destination": "webapp/tsconfig.json"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio.cpp",
+    "destination": "firmware/src/audio.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio.h",
+    "destination": "firmware/src/audio.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio_codec.cpp",
+    "destination": "firmware/src/audio_codec.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio_codec.h",
+    "destination": "firmware/src/audio_codec.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio_service.cpp",
+    "destination": "firmware/src/audio_service.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/audio_service.h",
+    "destination": "firmware/src/audio_service.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/board_status.cpp",
+    "destination": "firmware/src/board_status.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/board_status.h",
+    "destination": "firmware/src/board_status.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/certs.h",
+    "destination": "firmware/src/certs.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/config.h",
+    "destination": "firmware/src/config.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/display.cpp",
+    "destination": "firmware/src/display.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/display.h",
+    "destination": "firmware/src/display.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/epd4in2_wft.h",
+    "destination": "firmware/src/epd4in2_wft.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/epd_driver.cpp",
+    "destination": "firmware/src/epd_driver.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/epd_driver.h",
+    "destination": "firmware/src/epd_driver.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/epd_wft.h",
+    "destination": "firmware/src/epd_wft.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/main.cpp",
+    "destination": "firmware/src/main.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/network.cpp",
+    "destination": "firmware/src/network.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/network.h",
+    "destination": "firmware/src/network.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/offline_cache.cpp",
+    "destination": "firmware/src/offline_cache.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/offline_cache.h",
+    "destination": "firmware/src/offline_cache.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/ota.cpp",
+    "destination": "firmware/src/ota.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/ota.h",
+    "destination": "firmware/src/ota.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/portal.cpp",
+    "destination": "firmware/src/portal.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/portal.h",
+    "destination": "firmware/src/portal.h"
+  },
+  {
+    "source": "inksight-a0-fixed/src/storage.cpp",
+    "destination": "firmware/src/storage.cpp"
+  },
+  {
+    "source": "inksight-a0-fixed/src/storage.h",
+    "destination": "firmware/src/storage.h"
+  },
+  {
+    "source": "inksight-a0-fixed/data/portal_html.h",
+    "destination": "firmware/data/portal_html.h"
+  },
+  {
+    "source": "inksight-a0-fixed/merge_firmware.py",
+    "destination": "firmware/merge_firmware.py"
+  },
+  {
+    "source": "inksight-a0-fixed/platformio.ini",
+    "destination": "firmware/platformio.ini"
+  },
+  {
+    "source": "inksight/firmware/src/audio.cpp",
+    "destination": "firmware-s3-a1/src/audio.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/audio.h",
+    "destination": "firmware-s3-a1/src/audio.h"
+  },
+  {
+    "source": "inksight/firmware/src/audio_codec.cpp",
+    "destination": "firmware-s3-a1/src/audio_codec.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/audio_codec.h",
+    "destination": "firmware-s3-a1/src/audio_codec.h"
+  },
+  {
+    "source": "inksight/firmware/src/audio_service.cpp",
+    "destination": "firmware-s3-a1/src/audio_service.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/audio_service.h",
+    "destination": "firmware-s3-a1/src/audio_service.h"
+  },
+  {
+    "source": "inksight/firmware/src/board_status.cpp",
+    "destination": "firmware-s3-a1/src/board_status.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/board_status.h",
+    "destination": "firmware-s3-a1/src/board_status.h"
+  },
+  {
+    "source": "inksight/firmware/src/certs.h",
+    "destination": "firmware-s3-a1/src/certs.h"
+  },
+  {
+    "source": "inksight/firmware/src/config.h",
+    "destination": "firmware-s3-a1/src/config.h"
+  },
+  {
+    "source": "inksight/firmware/src/display.cpp",
+    "destination": "firmware-s3-a1/src/display.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/display.h",
+    "destination": "firmware-s3-a1/src/display.h"
+  },
+  {
+    "source": "inksight/firmware/src/epd4in2_wft.h",
+    "destination": "firmware-s3-a1/src/epd4in2_wft.h"
+  },
+  {
+    "source": "inksight/firmware/src/epd_driver.cpp",
+    "destination": "firmware-s3-a1/src/epd_driver.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/epd_driver.h",
+    "destination": "firmware-s3-a1/src/epd_driver.h"
+  },
+  {
+    "source": "inksight/firmware/src/epd_wft.h",
+    "destination": "firmware-s3-a1/src/epd_wft.h"
+  },
+  {
+    "source": "inksight/firmware/src/main.cpp",
+    "destination": "firmware-s3-a1/src/main.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/network.cpp",
+    "destination": "firmware-s3-a1/src/network.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/network.h",
+    "destination": "firmware-s3-a1/src/network.h"
+  },
+  {
+    "source": "inksight/firmware/src/offline_cache.cpp",
+    "destination": "firmware-s3-a1/src/offline_cache.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/offline_cache.h",
+    "destination": "firmware-s3-a1/src/offline_cache.h"
+  },
+  {
+    "source": "inksight/firmware/src/ota.cpp",
+    "destination": "firmware-s3-a1/src/ota.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/ota.h",
+    "destination": "firmware-s3-a1/src/ota.h"
+  },
+  {
+    "source": "inksight/firmware/src/portal.cpp",
+    "destination": "firmware-s3-a1/src/portal.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/portal.h",
+    "destination": "firmware-s3-a1/src/portal.h"
+  },
+  {
+    "source": "inksight/firmware/src/storage.cpp",
+    "destination": "firmware-s3-a1/src/storage.cpp"
+  },
+  {
+    "source": "inksight/firmware/src/storage.h",
+    "destination": "firmware-s3-a1/src/storage.h"
+  },
+  {
+    "source": "inksight/firmware/data/portal_html.h",
+    "destination": "firmware-s3-a1/data/portal_html.h"
+  },
+  {
+    "source": "inksight/firmware/partitions/inksight_16mb_ota.csv",
+    "destination": "firmware-s3-a1/partitions/inksight_16mb_ota.csv"
+  },
+  {
+    "source": "inksight/firmware/partitions/min_spiffs_ota.csv",
+    "destination": "firmware-s3-a1/partitions/min_spiffs_ota.csv"
+  },
+  {
+    "source": "inksight/firmware/merge_firmware.py",
+    "destination": "firmware-s3-a1/merge_firmware.py"
+  },
+  {
+    "source": "inksight/firmware/platformio.ini",
+    "destination": "firmware-s3-a1/platformio.ini"
+  },
+  {
+    "source": "inksight/LICENSE",
+    "destination": "LICENSES/InkSight-MIT.txt"
+  },
+  {
+    "source": "huawei-reference/LICENSE",
+    "destination": "LICENSES/Huawei-adaptation-MIT.txt"
+  },
+  {
+    "source": "inksight/docs/waveshare-s3-a1-zh.md",
+    "destination": "docs/waveshare-s3-a1-zh.md"
+  },
+  {
+    "source": "a0-repair/reference-jd.c",
+    "destination": "third_party/inktag/reference-jd.c"
+  }
+]
